@@ -9,8 +9,6 @@ It features a **primary–auxiliary modular design** that synergizes:
 - **Integrated Reconstruction**  refines local representations through a regulatory autoencoding pathway  
 - **Dynamic Augmentation**  perturbs data proportional to cellular importance, preserving heterogeneity  
 
-On six benchmark datasets, SynCC outperforms existing methods by up to **22.4% (ARI)**, **8.9% (NMI)**, and **12.3% (ACC)**, while also excelling in biological interpretability (marker gene identification).
-
 ## 📂 Repository Structure
 
 | File | Responsibility |
